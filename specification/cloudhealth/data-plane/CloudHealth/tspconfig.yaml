@@ -26,6 +26,7 @@ options:
   "@azure-typespec/http-client-csharp":
     package-name: "Azure.Monitor.CloudHealth"
     namespace: "{package-name}"
+    model-namespace: true
     emitter-output-dir: "{output-dir}/{service-dir}/{namespace}"
   "@azure-tools/typespec-ts":
     emitter-output-dir: "{output-dir}/{service-dir}/monitor-cloudhealth"
